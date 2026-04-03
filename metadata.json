@@ -1,0 +1,5 @@
+{
+  "name": "Astra Autonomous Agent",
+  "description": "A sophisticated autonomous task agent that decomposes complex goals into actionable steps and executes them with AI reasoning.",
+  "requestFramePermissions": []
+}
